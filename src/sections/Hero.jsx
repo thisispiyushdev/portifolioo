@@ -48,8 +48,11 @@ export function Hero() {
               Digital Marketing Specialist
             </h3>
             
-            <p className="text-primary text-base md:text-lg max-w-sm mb-12 leading-relaxed">
-              I plan strong strategic initiatives with deep analytical skills, driving brand visibility and revenue growth through innovative digital strategies.
+            <p className="text-primary text-base md:text-lg max-w-sm mb-6 leading-relaxed">
+              I have 4+ years of experience in the Digital Marketing Field. I plan strong strategic initiatives with deep analytical skills, driving brand visibility and revenue growth through innovative digital strategies.
+            </p>
+            <p className="text-primary text-sm md:text-base max-w-sm mb-12 leading-relaxed opacity-80">
+              Along with it having the experience with App marketing, flipkart ads, meeshow ads, tik-tok ads.
             </p>
             
             {/* Signature Placeholder */}

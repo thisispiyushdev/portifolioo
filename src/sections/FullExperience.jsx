@@ -3,49 +3,68 @@ import { useInView } from 'react-intersection-observer';
 
 const detailedExperience = [
   {
-    year: "2023 - Present",
-    company: "Digilantern",
-    role: "Digital Marketing Specialist",
+    year: "May 2024 - Present",
+    company: "Rozana Rural Commerce Pvt. Ltd.",
+    role: "Marketing Specialist",
     details: [
-      "Spearheaded comprehensive SEO strategies for 10+ B2B and B2C clients, significantly boosting organic traffic and keyword rankings.",
-      "Developed and executed data-driven content marketing strategies that improved audience engagement by 45%.",
-      "Managed high-budget PPC campaigns across Google Ads and Meta Ads, maintaining an average ROAS of 3.5x.",
-      "Collaborated with cross-functional teams to align marketing initiatives with overall business objectives and product launches.",
-      "Implemented advanced analytics tracking using GTM and Google Analytics 4 to map the complete user journey and optimize conversion rates."
+      "Performance Analysis of Ads (Meta Ads, Google Ads, Youtube Ads, Marketplace Campaigns Handling)",
+      "Retention Marketing - CRM (SMS, Whatsapp, RCS, Web Push Notification, App Push Notification, In-App Push, Flows Management)",
+      "Tools Using in work: Moengage, Apptrove, Karix, Gupshup",
+      "Handling Offline Marketing Branding",
+      "Local Search Visibility (Local SEO)"
     ]
   },
   {
-    year: "2021 - 2023",
-    company: "CSD Group",
-    role: "SEO Analyst",
+    year: "Feb 2024 - Apr 2025",
+    company: "WTicabs",
+    role: "Sr. Digital Marketing Executive",
     details: [
-      "Conducted in-depth website audits identifying technical SEO issues, resulting in a 40% improvement in site speed and crawlability.",
-      "Executed large-scale link-building campaigns securing high-authority backlinks in niche industry publications.",
-      "Optimized over 500 landing pages for specific long-tail keywords, leading to a 60% increase in targeted organic traffic.",
-      "Created monthly performance reports utilizing Looker Studio to present actionable insights to stakeholders.",
-      "Stayed ahead of Google algorithm updates, proactively adjusting on-page elements to prevent traffic drops."
+      "Strategy Development and Content Creation and Management",
+      "Optimize Website Structure",
+      "Analytics and Reporting (Analyze Website Traffic and User Behavior, Campaign Performance)",
+      "Team Collaboration and Leadership & Project Leader and Management",
+      "Social Media Account Analyzing and Strategy Developing",
+      "Performance Analysis of Ads (Meta Ads, Google Ads)"
     ]
   },
   {
-    year: "2020 - 2021",
-    company: "Oodles Technologies",
-    role: "Digital Marketing Executive",
+    year: "July 2022 - Jan 2024",
+    company: "Coworkrz & IIDL",
+    role: "Digital Marketing Trainer",
     details: [
-      "Managed end-to-end social media marketing across LinkedIn, Twitter, and Facebook for SaaS products.",
-      "Designed and launched email marketing workflows that nurtured leads and improved the sales pipeline conversion rate by 20%.",
-      "Assisted in the creation of webinars and digital events, handling promotional strategies and post-event follow-ups.",
-      "Monitored brand reputation and engaged with the community, maintaining a positive brand sentiment online."
+      "Attending training sessions of students and Trained 30+ Digital Marketing Students",
+      "Self-Generating Modules for Training Session",
+      "Implement digital marketing campaigns across various channels, such as social media, content marketing, and paid advertising.",
+      "Collaborate with the team to ensure campaigns align with overall marketing goals.",
+      "Manage and monitor social media accounts, including posting content, engaging with followers, and analyzing social media performance.",
+      "Implement social media advertising campaigns.",
+      "Provide regular reports on campaign performance and make data-driven recommendations.",
+      "Foster engagement with the target audience through social media interactions, comments, and other online forums."
     ]
   },
   {
-    year: "2019 - 2020",
-    company: "Fibr",
-    role: "Marketing Intern",
+    year: "Aug 2021 - June 2022",
+    company: "Webspy Technology",
+    role: "Digital Marketing Executive & Content Writer (Internship)",
     details: [
-      "Supported the marketing team in competitor analysis, market research, and audience segmentation.",
-      "Assisted in writing ad copy and social media captions that aligned with the brand voice.",
-      "Managed data entry and lead categorization in the CRM system.",
-      "Helped coordinate influencer outreach programs to expand brand visibility."
+      "Develop and create engaging and relevant content for digital channels, including website, blog posts, social media, and email",
+      "Optimize content for search engines (SEO) to improve visibility and reach",
+      "Seek opportunities for professional development in the field of digital marketing.",
+      "Monitor and analyze key performance indicators (KPIs) to assess the success of digital marketing efforts.",
+      "Implement strategies to enhance customer loyalty and satisfaction"
+    ]
+  },
+  {
+    year: "Jan 2021 - July 2021",
+    company: "Iweb Resource",
+    role: "Digital Marketing Executive (Internship)",
+    details: [
+      "Optimize website content and structure for search engines to improve organic search rankings.",
+      "Stay informed about industry trends and competitor activities.",
+      "Conduct competitive analysis to identify strengths, weaknesses, opportunities, and threats.",
+      "Utilize marketing technology tools and platforms to streamline processes and enhance campaign effectiveness.",
+      "Stay updated on the latest digital marketing tools and technologies.",
+      "Stay updated on industry best practices, trends, and emerging technologies."
     ]
   }
 ];

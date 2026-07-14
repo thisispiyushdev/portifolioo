@@ -1,79 +1,114 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { ArrowRight } from 'lucide-react';
 
-const testimonials = [
-  {
-    quote: "Varsha is an incredible strategist. She understood our vision perfectly and delivered a marketing plan that exceeded our expectations.",
-    name: "Jessica Lee",
-    title: "Founder, Avenue & Co.",
-    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80"
-  },
-  {
-    quote: "Professional, creative, and detail-oriented. The whole process was smooth from start to finish. Highly recommended.",
-    name: "David Carter",
-    title: "CEO, Studio Form",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80"
-  },
-  {
-    quote: "Our new digital strategy not only looks amazing but also performs exceptionally well. A massive boost to our ROI.",
-    name: "James Wilson",
-    title: "Marketing Director, Fuel",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80"
-  }
+const achievementsList = [
+  { year: "2022 - 2024", text: "2 Certificate of Appreciation by IIDL to Manage Projects" },
+  { year: "2021 - 2022", text: "Managed 40 Projects worth over $20K in WST as a Digital Marketing Executive." },
+  { year: "2022", text: "Get AdSense Approval Under 1 Month" },
+  { year: "Oct 2020 - Dec 2020", text: "Managed 10+ Projects During 3 months of Internship worth over $3k" },
+  { year: "2015 - 2020", text: "Got 5+ Certificates During Class 8 and 12 in Debates, Writing, & Speech Competitions" },
+  { year: "2013 - 2017", text: "Got 4 Medals From NGO and School For punctuality, good monitor of the class, and curriculum activity" },
+  { year: "2015 - 2019", text: "Being a Monitor of the Class for 5 Years Over a period of time I have developed my leadership skills" }
+];
+
+const educationList = [
+  { degree: "MBA (Marketing & Sales Management)", school: "Amity University", year: "Pursuing - 1 Year" },
+  { degree: "B.Com Program", school: "Delhi University", year: "Completed in 2023" },
+  { degree: "12th Pass (Commerce with Maths)", school: "G.S.K.V New-Delhi, CBSE Board", year: "Completed in 2020" },
+  { degree: "10th Pass", school: "G.S.K.V New-Delhi, CBSE Board", year: "Completed in 2018" }
+];
+
+const personalDetails = [
+  { label: "Father's Name", value: "Mr. Subhash Tiwari" },
+  { label: "Mother's Name", value: "Mrs. Nilu Devi" },
+  { label: "Marital Status", value: "Single" },
+  { label: "Nationality", value: "Indian" },
+  { label: "Religion", value: "Hindu" },
+  { label: "Gender", value: "Female" },
+  { label: "D.O.B", value: "11th August, 2002" },
+  { label: "Language known", value: "English and Hindi" },
+  { label: "Hobbies", value: "Book Reading, Writing Stories, Poems, & Songs" }
 ];
 
 export function Achievements() {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
   return (
-    <section id="testimonials" className="w-full border-b border-border bg-background">
-      <div className="container mx-auto max-w-[1400px]">
-        
-        {/* Header Row */}
-        <div className="grid grid-cols-1 md:grid-cols-3 border-b border-border">
-          <div className="p-6 lg:p-12 border-b md:border-b-0 md:border-r border-border">
-            <h2 className="font-serif text-3xl lg:text-4xl text-accent uppercase leading-tight">
-              What Clients<br/>Say
-            </h2>
-          </div>
-          <div className="p-6 lg:p-12 flex items-center border-b md:border-b-0 md:border-r border-border">
-            <p className="text-sm text-primary max-w-xs">
-              Honest feedback from amazing clients I've had the pleasure to work with.
-            </p>
-          </div>
-          <div className="p-6 lg:p-12 flex items-center justify-end">
-            <a href="#" className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary hover:text-accent transition-colors">
-              More Reviews <ArrowRight className="w-4 h-4" />
-            </a>
-          </div>
+    <section id="additional-details" className="w-full border-b border-border bg-surface/30 pt-12 pb-24">
+      <div className="container mx-auto max-w-[1400px] px-6 lg:px-12">
+        <div className="border-b border-border pb-8 mb-12">
+          <h2 className="font-serif text-3xl lg:text-5xl text-primary uppercase leading-tight">
+            Background &<br/>Milestones
+          </h2>
         </div>
 
-        {/* Grid Row */}
-        <div ref={ref} className="grid grid-cols-1 lg:grid-cols-3">
-          {testimonials.map((test, index) => (
-            <motion.div 
-              key={test.name}
-              initial={{ opacity: 0, y: 20 }}
-              animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5, delay: index * 0.2 }}
-              className={`p-8 lg:p-12 border-b lg:border-b-0 ${index !== testimonials.length - 1 ? 'lg:border-r border-border' : ''} bg-surface/30`}
-            >
-              <div className="text-accent text-4xl font-serif leading-none mb-6">“</div>
-              <p className="text-sm md:text-base text-primary mb-10 leading-relaxed font-medium">
-                {test.quote}
-              </p>
-              <div className="flex items-center gap-4">
-                <img src={test.image} alt={test.name} className="w-10 h-10 rounded-full object-cover grayscale" />
-                <div>
-                  <h4 className="text-xs font-bold text-primary">{test.name}</h4>
-                  <p className="text-[10px] text-gray-500 uppercase tracking-wider">{test.title}</p>
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
+        <div ref={ref} className="grid grid-cols-1 lg:grid-cols-3 gap-16 lg:gap-8">
+          
+          {/* Achievements */}
+          <div>
+            <h3 className="font-display text-2xl uppercase tracking-widest text-accent mb-8 border-b border-border pb-4">
+              Achievements
+            </h3>
+            <ul className="space-y-6">
+              {achievementsList.map((item, idx) => (
+                <motion.li 
+                  key={idx}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={inView ? { opacity: 1, y: 0 } : {}}
+                  transition={{ duration: 0.4, delay: idx * 0.1 }}
+                  className="flex flex-col"
+                >
+                  <span className="text-xs font-bold uppercase tracking-wider text-accent mb-1">{item.year}</span>
+                  <span className="text-sm md:text-base text-primary leading-relaxed">{item.text}</span>
+                </motion.li>
+              ))}
+            </ul>
+          </div>
 
+          {/* Education */}
+          <div>
+            <h3 className="font-display text-2xl uppercase tracking-widest text-accent mb-8 border-b border-border pb-4">
+              Education Background
+            </h3>
+            <ul className="space-y-8">
+              {educationList.map((item, idx) => (
+                <motion.li 
+                  key={idx}
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={inView ? { opacity: 1, y: 0 } : {}}
+                  transition={{ duration: 0.4, delay: 0.2 + idx * 0.1 }}
+                  className="flex flex-col"
+                >
+                  <h4 className="text-sm md:text-base font-bold text-primary mb-1">{item.degree}</h4>
+                  <span className="text-sm text-gray-500">{item.school}</span>
+                  <span className="text-xs font-bold uppercase tracking-wider text-accent mt-1">{item.year}</span>
+                </motion.li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Personal Details */}
+          <div>
+            <h3 className="font-display text-2xl uppercase tracking-widest text-accent mb-8 border-b border-border pb-4">
+              Personal Details
+            </h3>
+            <ul className="space-y-4">
+              {personalDetails.map((item, idx) => (
+                <motion.li 
+                  key={idx}
+                  initial={{ opacity: 0, x: 10 }}
+                  animate={inView ? { opacity: 1, x: 0 } : {}}
+                  transition={{ duration: 0.4, delay: 0.4 + idx * 0.1 }}
+                  className="flex flex-col border-b border-border/50 pb-3 last:border-0"
+                >
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 mb-1">{item.label}</span>
+                  <span className="text-sm md:text-base text-primary">{item.value}</span>
+                </motion.li>
+              ))}
+            </ul>
+          </div>
+
+        </div>
       </div>
     </section>
   );
